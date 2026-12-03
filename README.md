@@ -8,6 +8,13 @@ Master's student in Sustainable Development at the University of Warsaw, with ea
 
 ## Research projects
 
+**Reproducible Integration of Eurostat ICT Usage and Structural Business Statistics: Coverage Alignment and the Measurement of Enterprise AI Adoption**
+*NTTS 2027, Eurostat, Brussels, 16–18 March 2027. Extended abstract accepted.* · [Code and data](https://github.com/tahminamitoshi-star/ntts-2027-eurostat-ai-adoption)
+- Pulled Eurostat ICT usage survey and SBS data for 27 EU countries (2021, 2023, 2024) through the SDMX 3.0 API, and built a Python pipeline that aligns the two sources by sector and firm size
+- Derived upper and lower bounds for confidential cells; the reconstruction matched the published EU27 AI adoption rate within 0.12–0.19 percentage points
+- Showed that the choice of denominator changes the estimated number of AI-using enterprises by 6–11%
+- Logged every download, decision and source, with SHA-256 file hashes
+
 **AI Adoption, SME Productivity and Employment in the European Union: Evidence and Policy Lessons for Azerbaijan**
 *2nd International Conference "New Generation Economy: Challenges and Prospects", ESRI, Baku, 16 October 2026. Abstract accepted; presented online.*  
 With Md. Rezaur Rahman ([ORCID](https://orcid.org/0009-0003-3119-5576))
@@ -17,7 +24,7 @@ With Md. Rezaur Rahman ([ORCID](https://orcid.org/0009-0003-3119-5576))
 - Ran a structured Scopus search with a logged two-stage screening of 474 records
 
 **Trade Facilitation and Micro-Firm Export Entry in Bangladesh: A Critical Integrative Review and Research Agenda**
-*ISRC 2026, Dhaka University Research Society, Dhaka, 28 December 2026. Abstract submitted.*
+*2nd International Student Research Conference (ISRC 2026), Dhaka University Research Society, Dhaka, 28 December 2026. Abstract accepted for oral presentation.*
 - Reviewed 60 sources (2003–2026) on customs procedures, standards, trade finance, digital capability and SME internationalisation
 - Found that studies rarely measure whether micro-firms that did not export before start exporting
 - Proposed three testable propositions and two model designs (discrete-time hazard, difference-in-differences) using customs, tax-registry and survey data
