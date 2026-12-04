@@ -24,7 +24,8 @@ With Md. Rezaur Rahman ([ORCID](https://orcid.org/0009-0003-3119-5576))
 - Ran a structured Scopus search with a logged two-stage screening of 474 records
 
 **Trade Facilitation and Micro-Firm Export Entry in Bangladesh: A Critical Integrative Review and Research Agenda**
-*2nd International Student Research Conference (ISRC 2026), Dhaka University Research Society, Dhaka, 28 December 2026. Abstract accepted for oral presentation.*
+*2nd International Student Research Conference (ISRC 2026), Dhaka University Research Society, Dhaka, 28 December 2026. Abstract accepted for oral presentation.*  
+With Md. Rezaur Rahman ([ORCID](https://orcid.org/0009-0003-3119-5576))
 - Reviewed 60 sources (2003–2026) on customs procedures, standards, trade finance, digital capability and SME internationalisation
 - Found that studies rarely measure whether micro-firms that did not export before start exporting
 - Proposed three testable propositions and two model designs (discrete-time hazard, difference-in-differences) using customs, tax-registry and survey data
