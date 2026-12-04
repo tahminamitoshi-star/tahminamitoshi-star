@@ -9,7 +9,7 @@ Master's student in Sustainable Development at the University of Warsaw, with ea
 ## Research projects
 
 **Reproducible Integration of Eurostat ICT Usage and Structural Business Statistics: Coverage Alignment and the Measurement of Enterprise AI Adoption**
-*NTTS 2027, Eurostat, Brussels, 16–18 March 2027. Extended abstract accepted.* · [Code and data](https://github.com/tahminamitoshi-star/ntts-2027-eurostat-ai-adoption)
+*NTTS 2027, Eurostat, Brussels, 16–18 March 2027. Extended abstract accepted.* · [Code and data](https://github.com/tahminamitoshi-star/ntts-2027-eurostat-ai-adoption) · [DOI: 10.5281/zenodo.24804598](https://doi.org/10.5281/zenodo.24804598)
 - Pulled Eurostat ICT usage survey and SBS data for 27 EU countries (2021, 2023, 2024) through the SDMX 3.0 API, and built a Python pipeline that aligns the two sources by sector and firm size
 - Derived upper and lower bounds for confidential cells; the reconstruction matched the published EU27 AI adoption rate within 0.12–0.19 percentage points
 - Showed that the choice of denominator changes the estimated number of AI-using enterprises by 6–11%
